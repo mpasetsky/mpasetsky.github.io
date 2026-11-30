@@ -41,3 +41,11 @@ There is no build or automated test suite. Open the local preview and check:
 Future pushes to `main` update the site. No build command or output folder is needed; `.nojekyll` keeps hosting static.
 
 The content requirements are in `WEBSITE_SPEC.md`.
+
+## Compare the Jon Barron template
+
+Open `jon-barron.html` (or visit **http://localhost:8000/jon-barron.html** with the server running). The original homepage remains at `index.html`.
+
+The comparison uses [Jon Barron's actual HTML layout and stylesheet](https://github.com/jonbarron/jonbarron.github.io), adapted to your content. `jon-barron.css` is the downloaded upstream stylesheet; `jon-barron-adaptations.css` handles papers without thumbnails and minor accessibility/content adjustments. It uses Lato from Google Fonts, with system font fallbacks when offline. Compared with the original, it has smaller type, a centered name and contact row, a larger portrait, and tighter spacing. On mobile the portrait appears above the bio.
+
+To make this version the homepage, copy `jon-barron.html` over `index.html` and keep both Jon Barron CSS files. Its footer credits the source template.

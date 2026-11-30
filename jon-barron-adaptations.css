@@ -1,0 +1,11 @@
+/* Small content adaptations; jon-barron.css is the unmodified upstream stylesheet. */
+.bio-links { display: flex; justify-content: center; flex-wrap: wrap; gap: 14px; }
+.bio-links a + a::before { content: "/"; margin-right: 14px; color: var(--text-muted); }
+.paper-no-media { grid-template-columns: minmax(0, 1fr); }
+.paper-no-media .paper-info { padding: 12px 16px; }
+.papertitle { margin: 0 0 5px; }
+.paper-info p { margin: 4px 0; }
+.paper-venue { font-style: italic; }
+.contribution { font-size: 13px; }
+a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+.site-footer { padding: 16px; }
