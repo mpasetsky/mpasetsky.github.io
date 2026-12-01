@@ -1,6 +1,6 @@
 /* Small content adaptations; jon-barron.css is the unmodified upstream stylesheet. */
 .bio-links { display: flex; justify-content: center; flex-wrap: wrap; gap: 14px; }
-.bio-links a + a::before { content: "/"; margin-right: 14px; color: var(--text-muted); }
+.bio-links > * + *::before { content: "/"; margin-right: 14px; color: var(--text-muted); }
 .paper-no-media { grid-template-columns: minmax(0, 1fr); }
 .paper-no-media .paper-info { padding: 12px 16px; }
 .papertitle { margin: 0 0 5px; }
@@ -9,3 +9,9 @@
 .contribution { font-size: 13px; }
 a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
 .site-footer { padding: 16px; }
+
+.email { white-space: nowrap; }
+
+/* Linked thumbnails need the same sizing as the template's direct-child images. */
+.paper-media > a { display: block; }
+.paper-media > a > img { display: block; width: 100%; height: auto; }

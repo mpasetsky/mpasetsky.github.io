@@ -5,51 +5,62 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Myles Pasetsky is a Cornell undergraduate researching model-based control and adaptation, reinforcement learning, and robotics.">
   <title>Myles Pasetsky</title>
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="jon-barron.css">
+  <link rel="stylesheet" href="jon-barron-adaptations.css">
 </head>
 <body>
-  <main>
-    <header class="profile">
-      <div class="biography">
-        <h1>Myles Pasetsky</h1>
-        <p>I am a senior undergraduate at <a href="https://www.cornell.edu/">Cornell University</a> studying computer science with a minor in mathematics. I conduct research in model-based control and adaptation, advised by <a href="https://sdean.website/">Prof. Sarah Dean</a> and <a href="https://pculbertson.github.io/">Prof. Preston Culbertson</a>.</p>
+  <main class="page">
+    <header class="bio">
+      <div class="bio-text">
+        <h1 class="name">Myles Pasetsky</h1>
+        <p>I am a senior undergraduate at <a href="https://www.cornell.edu/">Cornell University</a> studying computer science with a minor in mathematics. I conduct research in model-based control and adaptation with learned dynamics models, advised by <a href="https://sdean.website/">Prof. Sarah Dean</a> and <a href="https://pculbertson.github.io/">Prof. Preston Culbertson</a>.</p>
         <p>My research interests lie at the intersection of reinforcement learning, robotics, and control theory.</p>
-        <nav class="contact-links" aria-label="Contact and profiles">
-          <a href="mailto:mhp58@cornell.edu">Email</a>
+        <nav class="bio-links" aria-label="Contact and profiles">
+          <span class="email">mhp58 at cornell edu</span>
           <!-- Add files/cv.pdf, then uncomment: <a href="files/cv.pdf">CV</a> -->
+          <a href="https://scholar.google.com/citations?user=Ukc79QkAAAAJ&amp;hl=en">Google Scholar</a>
           <a href="https://github.com/mpasetsky">GitHub</a>
           <a href="https://linkedin.com/in/myles-pasetsky">LinkedIn</a>
         </nav>
       </div>
-      <img class="headshot" src="images/headshot.jpeg" alt="Portrait of Myles Pasetsky" width="220" height="220">
+      <div class="bio-photo">
+        <a href="images/headshot.jpeg"><img src="images/headshot.jpeg" alt="Portrait of Myles Pasetsky" width="800" height="800"></a>
+      </div>
     </header>
 
     <section aria-labelledby="publications-heading">
-      <h2 id="publications-heading">Publications</h2>
+      <div class="section-header"><h2 id="publications-heading">Publications</h2></div>
+      <div class="papers">
       <!-- Copy an article to add a paper; keep the newest entry first.
-           Optional thumbnail before .publication-details:
-           <img class="publication-thumbnail" src="images/your-image.jpg"
-                alt="Describe the research figure" width="160" height="120">
-      -->
-      <article class="publication">
-        <div class="publication-details">
-          <h3>Multi-Step Dynamics Models Are Harder to Adapt from Closed-Loop Data</h3>
+           Use .paper-no-media when there is no thumbnail; otherwise add
+           a .paper-media div before .paper-info, as in the balloon entry. -->
+      <article class="paper">
+        <div class="paper-media">
+          <a href="files/nonlinear-highlight-cost.pdf"><img src="images/nonlinear-highlight-cost.png" alt="Episode cost gap versus task episodes for MLP, Transformer, and Consistency models."></a>
+        </div>
+        <div class="paper-info">
+          <h3 class="papertitle">Multi-Step Dynamics Models Are Harder to Adapt from Closed-Loop Data</h3>
           <p><strong>Myles Pasetsky</strong>, Yahya Sattar, Preston Culbertson, Sarah Dean</p>
-          <p class="venue">Submitted to Learning for Dynamics and Control (L4DC 2027).</p>
-          <!-- Add a manuscript link only when publicly available and approved for sharing. -->
+          <p class="paper-venue">Submitted to Learning for Dynamics and Control (L4DC 2027).</p>
+          <p class="paper-links">Paper (coming soon) / Code (coming soon)</p>
+          <!-- Replace with links only when public and approved for sharing. -->
         </div>
       </article>
 
-      <article class="publication">
-        <div class="publication-details">
-          <h3>High-Altitude Balloon Station-Keeping with First Order Model Predictive Control</h3>
-          <p><strong>Myles Pasetsky*</strong>, J. Lin*, B. Guo, Sarah Dean</p>
-          <p class="venue">IEEE International Conference on Robotics and Automation (ICRA), 2026.</p>
-          <p class="publication-links"><a href="https://arxiv.org/abs/2511.07761">Paper</a></p>
+      <article class="paper">
+        <div class="paper-media">
+          <a href="files/balloon-diagram.pdf"><img src="images/balloon-diagram.png" alt="Balloon station-keeping diagram showing predicted wind, predicted and actual trajectories, and a replanning point above the station." width="1000" height="736"></a>
+        </div>
+        <div class="paper-info">
+          <h3 class="papertitle">High-Altitude Balloon Station-Keeping with First Order Model Predictive Control</h3>
+          <p><strong>Myles Pasetsky*</strong>, J. Lin*, Bradley Guo*, Sarah Dean</p>
+          <p class="paper-venue">IEEE International Conference on Robotics and Automation (ICRA), 2026.</p>
+          <p class="paper-links"><a href="https://arxiv.org/abs/2511.07761">Paper</a> / <a href="https://github.com/sdean-group/balloon-learning-environment">Code</a></p>
           <p class="contribution">* Equal contribution.</p>
           <!-- Add approved poster, code, or project links here when available. -->
         </div>
       </article>
+      </div>
     </section>
 
     <!-- Uncomment this section only after adding real projects and repository URLs.
@@ -59,6 +70,7 @@
       </ul>
     </section>
     -->
+    <footer class="site-footer">Template adapted from <a href="https://github.com/jonbarron/jonbarron.github.io">Jon Barron</a>.</footer>
   </main>
 </body>
 </html>
