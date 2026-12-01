@@ -17,11 +17,11 @@ Visit **http://localhost:8000**. Refresh after edits; press **Ctrl+C** in the te
 - **Biography, contact links, publications:** edit `index.html`.
 - **Appearance:** edit `jon-barron-adaptations.css`. `jon-barron.css` is the unmodified upstream stylesheet.
 - **Headshot:** replace `images/headshot.jpeg` to update your photo. It appears beside the biography on desktop and above it on mobile.
-- **CV:** add your PDF as `files/cv.pdf`, then uncomment the CV link in `index.html`. Replace that file to update it.
+- **CV:** replace `files/cv.pdf` to update the linked CV.
 - **New paper:** copy a publication `<article>` and place it first. Update the title, authors, venue/status, and available links. For a thumbnail, follow the balloon entry; use `paper-no-media` when there is no image.
 - **Projects:** uncomment the Selected Projects section and add real entries to its list, e.g. `<li><a href="YOUR_REPOSITORY_URL">Project name</a> — Brief description.</li>`.
 
-Your headshot is included. The CV and projects are omitted until supplied so the site has no broken assets or placeholder links. The L4DC manuscript is listed as submitted, with paper and code coming soon; only add links when public and approved for sharing.
+Your headshot is included. Projects are omitted until supplied so the site has no placeholder links. The L4DC manuscript is listed as submitted, with paper and code coming soon; only add links when public and approved for sharing.
 
 ## Check changes
 
